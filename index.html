@@ -1790,8 +1790,10 @@
    const oldHome=window.goHome;
    if(typeof oldHome==='function')window.goHome=function(){oldHome.apply(this,arguments);setTimeout(addTools,0)};
    addTools();
-   const observer=new MutationObserver(()=>{addTools();refresh()});
-   observer.observe(app,{childList:true,subtree:true});
+   const observer=new MutationObserver(()=>{
+  if(!document.getElementById('gani-tools') && document.querySelector('.hero')) addTools();
+});
+observer.observe(app,{childList:true});
   })();
   </script>
 
