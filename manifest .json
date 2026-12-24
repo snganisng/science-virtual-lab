@@ -1,0 +1,25 @@
+{
+  "name": "S. நாகூர் கனி – அறிவியல் மெய்நிகர் ஆய்வகம்",
+  "short_name": "அறிவியல் ஆய்வகம்",
+  "description": "10-ஆம் வகுப்பு அறிவியல் 14 செய்முறைகளுக்கான ஆஃப்லைன் மெய்நிகர் ஆய்வகம்",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07152f",
+  "theme_color": "#07152f",
+  "lang": "ta",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
